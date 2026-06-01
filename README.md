@@ -10,6 +10,7 @@
 
 Para o colaborador, a ARIA é simplesmente uma colega de TI — extremamente competente e atenciosa.
 
+![alt text](image-12.png)
 ---
 
 ## ✨ Funcionalidades
